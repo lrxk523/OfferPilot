@@ -1,0 +1,970 @@
+[
+  {
+    "platform": "mock",
+    "externalId": "boss-001",
+    "company": "星河科技",
+    "title": "前端开发工程师",
+    "city": "上海",
+    "description": "星河科技正在招聘前端开发工程师。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：1。",
+    "requirements": [
+      "熟悉 TypeScript",
+      "了解 React",
+      "有高质量项目经历",
+      "本科及以上学历"
+    ],
+    "salary": "15-25K",
+    "publishedAt": "2026-09-01T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-01T10:00:00.000Z",
+    "platformStatus": "open",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-1.html",
+    "rawSignals": {
+      "listingExists": true,
+      "repostCount": 0,
+      "recruitmentCountChanged": true,
+      "descriptionChanged": true,
+      "resumeViewed": true,
+      "applicationStatusChanged": true
+    },
+    "hr": {
+      "externalId": "hr-1",
+      "nameOrAlias": "招聘负责人1",
+      "lastActiveAt": "2026-09-01T08:30:00.000Z",
+      "lastReplyAt": "",
+      "replyRate": null,
+      "averageReplyMinutes": null,
+      "recentActivitySignals": [
+        "今日活跃",
+        "查看过候选人"
+      ],
+      "accountType": "recruiter",
+      "signalConfidence": 0.9
+    }
+  },
+  {
+    "platform": "mock",
+    "externalId": "boss-002",
+    "company": "云帆软件",
+    "title": "Web前端开发",
+    "city": "北京",
+    "description": "云帆软件正在招聘Web前端开发。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：2。",
+    "requirements": [
+      "熟悉 JavaScript",
+      "了解 HTML",
+      "具备良好的学习能力",
+      "可尽快到岗"
+    ],
+    "salary": "12-20K",
+    "publishedAt": "2026-09-02T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-02T10:00:00.000Z",
+    "platformStatus": "open",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-2.html",
+    "rawSignals": {
+      "listingExists": true,
+      "repostCount": 1,
+      "recruitmentCountChanged": false,
+      "descriptionChanged": false,
+      "resumeViewed": false,
+      "applicationStatusChanged": false
+    },
+    "hr": {
+      "externalId": "hr-2",
+      "nameOrAlias": "招聘负责人2",
+      "lastActiveAt": "2026-09-02T08:30:00.000Z",
+      "lastReplyAt": "2026-09-02T08:00:00.000Z",
+      "replyRate": 0.88,
+      "averageReplyMinutes": 42,
+      "recentActivitySignals": [
+        "本周活跃"
+      ],
+      "accountType": "manager",
+      "signalConfidence": 0.9
+    }
+  },
+  {
+    "platform": "mock",
+    "externalId": "boss-003",
+    "company": "微光智能",
+    "title": "全栈开发工程师",
+    "city": "杭州",
+    "description": "微光智能正在招聘全栈开发工程师。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：3。",
+    "requirements": [
+      "熟悉 TypeScript",
+      "了解 Node.js",
+      "具备良好的学习能力",
+      "本科及以上学历"
+    ],
+    "salary": "10-18K",
+    "publishedAt": "2026-09-03T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-03T10:00:00.000Z",
+    "platformStatus": "open",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-3.html",
+    "rawSignals": {
+      "listingExists": true,
+      "repostCount": 2,
+      "recruitmentCountChanged": false,
+      "descriptionChanged": false,
+      "resumeViewed": false,
+      "applicationStatusChanged": false
+    },
+    "hr": {
+      "externalId": "hr-3",
+      "nameOrAlias": "招聘负责人3",
+      "lastActiveAt": "2026-09-03T08:30:00.000Z",
+      "lastReplyAt": "2026-09-03T08:00:00.000Z",
+      "replyRate": 0.86,
+      "averageReplyMinutes": 54,
+      "recentActivitySignals": [
+        "本周活跃"
+      ],
+      "accountType": "manager",
+      "signalConfidence": 0.9
+    }
+  },
+  {
+    "platform": "mock",
+    "externalId": "boss-004",
+    "company": "海岳网络",
+    "title": "前端实习生",
+    "city": "深圳",
+    "description": "海岳网络正在招聘前端实习生。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：4。",
+    "requirements": [
+      "熟悉 JavaScript",
+      "了解 Vue",
+      "有高质量项目经历",
+      "可尽快到岗"
+    ],
+    "salary": "10-18K",
+    "publishedAt": "2026-09-04T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-04T10:00:00.000Z",
+    "platformStatus": "open",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-4.html",
+    "rawSignals": {
+      "listingExists": true,
+      "repostCount": 3,
+      "recruitmentCountChanged": false,
+      "descriptionChanged": false,
+      "resumeViewed": false,
+      "applicationStatusChanged": true
+    },
+    "hr": {
+      "externalId": "hr-4",
+      "nameOrAlias": "招聘负责人4",
+      "lastActiveAt": "2026-09-04T08:30:00.000Z",
+      "lastReplyAt": "2026-09-04T08:00:00.000Z",
+      "replyRate": 0.8400000000000001,
+      "averageReplyMinutes": 66,
+      "recentActivitySignals": [
+        "今日活跃",
+        "查看过候选人"
+      ],
+      "accountType": "manager",
+      "signalConfidence": 0.9
+    }
+  },
+  {
+    "platform": "mock",
+    "externalId": "boss-005",
+    "company": "青木数据",
+    "title": "Node.js开发工程师",
+    "city": "南京",
+    "description": "青木数据正在招聘Node.js开发工程师。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：5。",
+    "requirements": [
+      "熟悉 Node.js",
+      "了解 TypeScript",
+      "具备良好的学习能力",
+      "本科及以上学历"
+    ],
+    "salary": "15-25K",
+    "publishedAt": "2026-09-05T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-05T10:00:00.000Z",
+    "platformStatus": "open",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-5.html",
+    "rawSignals": {
+      "listingExists": true,
+      "repostCount": 0,
+      "recruitmentCountChanged": false,
+      "descriptionChanged": false,
+      "resumeViewed": true,
+      "applicationStatusChanged": false
+    },
+    "hr": {
+      "externalId": "hr-5",
+      "nameOrAlias": "招聘负责人5",
+      "lastActiveAt": "2026-09-05T08:30:00.000Z",
+      "lastReplyAt": "2026-09-05T08:00:00.000Z",
+      "replyRate": 0.8200000000000001,
+      "averageReplyMinutes": 78,
+      "recentActivitySignals": [
+        "本周活跃"
+      ],
+      "accountType": "manager",
+      "signalConfidence": 0.9
+    }
+  },
+  {
+    "platform": "mock",
+    "externalId": "boss-006",
+    "company": "长桥教育",
+    "title": "数据产品经理",
+    "city": "成都",
+    "description": "长桥教育正在招聘数据产品经理。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：6。",
+    "requirements": [
+      "熟悉 SQL",
+      "了解 沟通",
+      "具备良好的学习能力",
+      "可尽快到岗"
+    ],
+    "salary": "12-20K",
+    "publishedAt": "2026-09-06T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-06T10:00:00.000Z",
+    "platformStatus": "open",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-6.html",
+    "rawSignals": {
+      "listingExists": true,
+      "repostCount": 1,
+      "recruitmentCountChanged": true,
+      "descriptionChanged": false,
+      "resumeViewed": false,
+      "applicationStatusChanged": false
+    },
+    "hr": {
+      "externalId": "hr-6",
+      "nameOrAlias": "招聘负责人6",
+      "lastActiveAt": "2026-09-06T08:30:00.000Z",
+      "lastReplyAt": "",
+      "replyRate": null,
+      "averageReplyMinutes": null,
+      "recentActivitySignals": [
+        "本周活跃"
+      ],
+      "accountType": "manager",
+      "signalConfidence": 0.9
+    }
+  },
+  {
+    "platform": "mock",
+    "externalId": "boss-007",
+    "company": "极昼互动",
+    "title": "前端开发工程师",
+    "city": "上海",
+    "description": "极昼互动正在招聘前端开发工程师。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：7。",
+    "requirements": [
+      "熟悉 TypeScript",
+      "了解 React",
+      "有高质量项目经历",
+      "本科及以上学历"
+    ],
+    "salary": "10-18K",
+    "publishedAt": "2026-09-07T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-07T10:00:00.000Z",
+    "platformStatus": "open",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-7.html",
+    "rawSignals": {
+      "listingExists": true,
+      "repostCount": 2,
+      "recruitmentCountChanged": false,
+      "descriptionChanged": true,
+      "resumeViewed": false,
+      "applicationStatusChanged": true
+    },
+    "hr": {
+      "externalId": "hr-7",
+      "nameOrAlias": "招聘负责人7",
+      "lastActiveAt": "2026-09-01T08:30:00.000Z",
+      "lastReplyAt": "2026-09-07T08:00:00.000Z",
+      "replyRate": 0.78,
+      "averageReplyMinutes": 102,
+      "recentActivitySignals": [
+        "今日活跃",
+        "查看过候选人"
+      ],
+      "accountType": "recruiter",
+      "signalConfidence": 0.9
+    }
+  },
+  {
+    "platform": "mock",
+    "externalId": "boss-008",
+    "company": "远峰云",
+    "title": "Web前端开发",
+    "city": "北京",
+    "description": "远峰云正在招聘Web前端开发。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：8。",
+    "requirements": [
+      "熟悉 JavaScript",
+      "了解 HTML",
+      "具备良好的学习能力",
+      "可尽快到岗"
+    ],
+    "salary": "10-18K",
+    "publishedAt": "2026-09-08T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-01T10:00:00.000Z",
+    "platformStatus": "open",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-8.html",
+    "rawSignals": {
+      "listingExists": true,
+      "repostCount": 3,
+      "recruitmentCountChanged": false,
+      "descriptionChanged": false,
+      "resumeViewed": false,
+      "applicationStatusChanged": false
+    },
+    "hr": {
+      "externalId": "hr-8",
+      "nameOrAlias": "招聘负责人8",
+      "lastActiveAt": "2026-09-02T08:30:00.000Z",
+      "lastReplyAt": "2026-09-08T08:00:00.000Z",
+      "replyRate": 0.76,
+      "averageReplyMinutes": 114,
+      "recentActivitySignals": [
+        "本周活跃"
+      ],
+      "accountType": "manager",
+      "signalConfidence": 0.9
+    }
+  },
+  {
+    "platform": "mock",
+    "externalId": "boss-009",
+    "company": "拾光旅行",
+    "title": "全栈开发工程师",
+    "city": "杭州",
+    "description": "拾光旅行正在招聘全栈开发工程师。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：9。",
+    "requirements": [
+      "熟悉 TypeScript",
+      "了解 Node.js",
+      "具备良好的学习能力",
+      "本科及以上学历"
+    ],
+    "salary": "15-25K",
+    "publishedAt": "2026-09-09T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-09T10:00:00.000Z",
+    "platformStatus": "open",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-9.html",
+    "rawSignals": {
+      "listingExists": true,
+      "repostCount": 0,
+      "recruitmentCountChanged": false,
+      "descriptionChanged": false,
+      "resumeViewed": true,
+      "applicationStatusChanged": false
+    },
+    "hr": {
+      "externalId": "hr-9",
+      "nameOrAlias": "招聘负责人9",
+      "lastActiveAt": "2026-09-03T08:30:00.000Z",
+      "lastReplyAt": "2026-09-01T08:00:00.000Z",
+      "replyRate": 0.74,
+      "averageReplyMinutes": 126,
+      "recentActivitySignals": [
+        "本周活跃"
+      ],
+      "accountType": "manager",
+      "signalConfidence": 0.9
+    }
+  },
+  {
+    "platform": "mock",
+    "externalId": "boss-010",
+    "company": "启明金融科技",
+    "title": "前端实习生",
+    "city": "深圳",
+    "description": "启明金融科技正在招聘前端实习生。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：10。",
+    "requirements": [
+      "熟悉 JavaScript",
+      "了解 Vue",
+      "有高质量项目经历",
+      "可尽快到岗"
+    ],
+    "salary": "12-20K",
+    "publishedAt": "2026-09-10T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-10T10:00:00.000Z",
+    "platformStatus": "open",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-10.html",
+    "rawSignals": {
+      "listingExists": true,
+      "repostCount": 1,
+      "recruitmentCountChanged": false,
+      "descriptionChanged": false,
+      "resumeViewed": false,
+      "applicationStatusChanged": true
+    },
+    "hr": {
+      "externalId": "hr-10",
+      "nameOrAlias": "招聘负责人10",
+      "lastActiveAt": "2026-09-04T08:30:00.000Z",
+      "lastReplyAt": "2026-09-02T08:00:00.000Z",
+      "replyRate": 0.72,
+      "averageReplyMinutes": 138,
+      "recentActivitySignals": [
+        "今日活跃",
+        "查看过候选人"
+      ],
+      "accountType": "manager",
+      "signalConfidence": 0.9
+    }
+  },
+  {
+    "platform": "mock",
+    "externalId": "boss-011",
+    "company": "北辰网络",
+    "title": "Node.js开发工程师",
+    "city": "南京",
+    "description": "北辰网络正在招聘Node.js开发工程师。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：11。",
+    "requirements": [
+      "熟悉 Node.js",
+      "了解 TypeScript",
+      "具备良好的学习能力",
+      "本科及以上学历"
+    ],
+    "salary": "10-18K",
+    "publishedAt": "2026-09-01T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-01T10:00:00.000Z",
+    "platformStatus": "open",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-11.html",
+    "rawSignals": {
+      "listingExists": true,
+      "repostCount": 2,
+      "recruitmentCountChanged": true,
+      "descriptionChanged": false,
+      "resumeViewed": false,
+      "applicationStatusChanged": false
+    },
+    "hr": {
+      "externalId": "hr-11",
+      "nameOrAlias": "招聘负责人11",
+      "lastActiveAt": "2026-09-05T08:30:00.000Z",
+      "lastReplyAt": "",
+      "replyRate": null,
+      "averageReplyMinutes": null,
+      "recentActivitySignals": [
+        "本周活跃"
+      ],
+      "accountType": "manager",
+      "signalConfidence": 0.9
+    }
+  },
+  {
+    "platform": "mock",
+    "externalId": "boss-012",
+    "company": "知行工具",
+    "title": "数据产品经理",
+    "city": "成都",
+    "description": "知行工具正在招聘数据产品经理。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：12。",
+    "requirements": [
+      "熟悉 SQL",
+      "了解 沟通",
+      "具备良好的学习能力",
+      "可尽快到岗"
+    ],
+    "salary": "10-18K",
+    "publishedAt": "2026-09-02T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-02T10:00:00.000Z",
+    "platformStatus": "open",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-12.html",
+    "rawSignals": {
+      "listingExists": true,
+      "repostCount": 3,
+      "recruitmentCountChanged": false,
+      "descriptionChanged": false,
+      "resumeViewed": false,
+      "applicationStatusChanged": false
+    },
+    "hr": {
+      "externalId": "hr-12",
+      "nameOrAlias": "招聘负责人12",
+      "lastActiveAt": "2026-09-06T08:30:00.000Z",
+      "lastReplyAt": "2026-09-04T08:00:00.000Z",
+      "replyRate": 0.68,
+      "averageReplyMinutes": 162,
+      "recentActivitySignals": [
+        "本周活跃"
+      ],
+      "accountType": "manager",
+      "signalConfidence": 0.9
+    }
+  },
+  {
+    "platform": "mock",
+    "externalId": "boss-013",
+    "company": "星河科技",
+    "title": "前端开发工程师",
+    "city": "上海",
+    "description": "星河科技正在招聘前端开发工程师。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：13。",
+    "requirements": [
+      "熟悉 TypeScript",
+      "了解 React",
+      "有高质量项目经历",
+      "本科及以上学历"
+    ],
+    "salary": "15-25K",
+    "publishedAt": "2026-09-03T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-03T10:00:00.000Z",
+    "platformStatus": "open",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-13.html",
+    "rawSignals": {
+      "listingExists": true,
+      "repostCount": 0,
+      "recruitmentCountChanged": false,
+      "descriptionChanged": true,
+      "resumeViewed": true,
+      "applicationStatusChanged": true
+    },
+    "hr": {
+      "externalId": "hr-1",
+      "nameOrAlias": "招聘负责人1",
+      "lastActiveAt": "2026-09-01T08:30:00.000Z",
+      "lastReplyAt": "2026-09-05T08:00:00.000Z",
+      "replyRate": 0.66,
+      "averageReplyMinutes": 174,
+      "recentActivitySignals": [
+        "今日活跃",
+        "查看过候选人"
+      ],
+      "accountType": "recruiter",
+      "signalConfidence": 0.9
+    }
+  },
+  {
+    "platform": "mock",
+    "externalId": "boss-014",
+    "company": "云帆软件",
+    "title": "Web前端开发",
+    "city": "北京",
+    "description": "云帆软件正在招聘Web前端开发。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：14。",
+    "requirements": [
+      "熟悉 JavaScript",
+      "了解 HTML",
+      "具备良好的学习能力",
+      "可尽快到岗"
+    ],
+    "salary": "12-20K",
+    "publishedAt": "2026-09-04T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-04T10:00:00.000Z",
+    "platformStatus": "open",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-14.html",
+    "rawSignals": {
+      "listingExists": true,
+      "repostCount": 1,
+      "recruitmentCountChanged": false,
+      "descriptionChanged": false,
+      "resumeViewed": false,
+      "applicationStatusChanged": false
+    },
+    "hr": {
+      "externalId": "hr-2",
+      "nameOrAlias": "招聘负责人2",
+      "lastActiveAt": "2026-09-02T08:30:00.000Z",
+      "lastReplyAt": "2026-09-06T08:00:00.000Z",
+      "replyRate": 0.64,
+      "averageReplyMinutes": 186,
+      "recentActivitySignals": [
+        "本周活跃"
+      ],
+      "accountType": "manager",
+      "signalConfidence": 0.9
+    }
+  },
+  {
+    "platform": "mock",
+    "externalId": "boss-015",
+    "company": "微光智能",
+    "title": "全栈开发工程师",
+    "city": "杭州",
+    "description": "微光智能正在招聘全栈开发工程师。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：15。",
+    "requirements": [
+      "熟悉 TypeScript",
+      "了解 Node.js",
+      "具备良好的学习能力",
+      "本科及以上学历"
+    ],
+    "salary": "10-18K",
+    "publishedAt": "2026-09-05T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-01T10:00:00.000Z",
+    "platformStatus": "open",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-15.html",
+    "rawSignals": {
+      "listingExists": true,
+      "repostCount": 2,
+      "recruitmentCountChanged": false,
+      "descriptionChanged": false,
+      "resumeViewed": false,
+      "applicationStatusChanged": false
+    },
+    "hr": {
+      "externalId": "hr-3",
+      "nameOrAlias": "招聘负责人3",
+      "lastActiveAt": "2026-09-03T08:30:00.000Z",
+      "lastReplyAt": "2026-09-07T08:00:00.000Z",
+      "replyRate": 0.62,
+      "averageReplyMinutes": 198,
+      "recentActivitySignals": [
+        "本周活跃"
+      ],
+      "accountType": "manager",
+      "signalConfidence": 0.9
+    }
+  },
+  {
+    "platform": "mock",
+    "externalId": "boss-016",
+    "company": "海岳网络",
+    "title": "前端实习生",
+    "city": "深圳",
+    "description": "海岳网络正在招聘前端实习生。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：16。",
+    "requirements": [
+      "熟悉 JavaScript",
+      "了解 Vue",
+      "有高质量项目经历",
+      "可尽快到岗"
+    ],
+    "salary": "10-18K",
+    "publishedAt": "2026-09-06T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-06T10:00:00.000Z",
+    "platformStatus": "open",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-16.html",
+    "rawSignals": {
+      "listingExists": true,
+      "repostCount": 3,
+      "recruitmentCountChanged": true,
+      "descriptionChanged": false,
+      "resumeViewed": false,
+      "applicationStatusChanged": true
+    },
+    "hr": {
+      "externalId": "hr-4",
+      "nameOrAlias": "招聘负责人4",
+      "lastActiveAt": "2026-09-04T08:30:00.000Z",
+      "lastReplyAt": "",
+      "replyRate": null,
+      "averageReplyMinutes": null,
+      "recentActivitySignals": [
+        "今日活跃",
+        "查看过候选人"
+      ],
+      "accountType": "manager",
+      "signalConfidence": 0.9
+    }
+  },
+  {
+    "platform": "mock",
+    "externalId": "boss-017",
+    "company": "青木数据",
+    "title": "Node.js开发工程师",
+    "city": "南京",
+    "description": "青木数据正在招聘Node.js开发工程师。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：17。",
+    "requirements": [
+      "熟悉 Node.js",
+      "了解 TypeScript",
+      "具备良好的学习能力",
+      "本科及以上学历"
+    ],
+    "salary": "15-25K",
+    "publishedAt": "2026-09-07T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-07T10:00:00.000Z",
+    "platformStatus": "open",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-17.html",
+    "rawSignals": {
+      "listingExists": true,
+      "repostCount": 0,
+      "recruitmentCountChanged": false,
+      "descriptionChanged": false,
+      "resumeViewed": true,
+      "applicationStatusChanged": false
+    },
+    "hr": {
+      "externalId": "hr-5",
+      "nameOrAlias": "招聘负责人5",
+      "lastActiveAt": "2026-09-05T08:30:00.000Z",
+      "lastReplyAt": "2026-09-01T08:00:00.000Z",
+      "replyRate": 0.5800000000000001,
+      "averageReplyMinutes": 222,
+      "recentActivitySignals": [
+        "本周活跃"
+      ],
+      "accountType": "manager",
+      "signalConfidence": 0.9
+    }
+  },
+  {
+    "platform": "mock",
+    "externalId": "boss-018",
+    "company": "长桥教育",
+    "title": "数据产品经理",
+    "city": "成都",
+    "description": "长桥教育正在招聘数据产品经理。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：18。",
+    "requirements": [
+      "熟悉 SQL",
+      "了解 沟通",
+      "具备良好的学习能力",
+      "可尽快到岗"
+    ],
+    "salary": "12-20K",
+    "publishedAt": "2026-09-08T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-08T10:00:00.000Z",
+    "platformStatus": "open",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-18.html",
+    "rawSignals": {
+      "listingExists": true,
+      "repostCount": 1,
+      "recruitmentCountChanged": false,
+      "descriptionChanged": false,
+      "resumeViewed": false,
+      "applicationStatusChanged": false
+    },
+    "hr": {
+      "externalId": "hr-6",
+      "nameOrAlias": "招聘负责人6",
+      "lastActiveAt": "2026-09-06T08:30:00.000Z",
+      "lastReplyAt": "2026-09-02T08:00:00.000Z",
+      "replyRate": 0.56,
+      "averageReplyMinutes": 234,
+      "recentActivitySignals": [
+        "本周活跃"
+      ],
+      "accountType": "manager",
+      "signalConfidence": 0.9
+    }
+  },
+  {
+    "platform": "mock",
+    "externalId": "boss-019",
+    "company": "极昼互动",
+    "title": "前端开发工程师",
+    "city": "上海",
+    "description": "极昼互动正在招聘前端开发工程师。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：19。",
+    "requirements": [
+      "熟悉 TypeScript",
+      "了解 React",
+      "有高质量项目经历",
+      "本科及以上学历"
+    ],
+    "salary": "10-18K",
+    "publishedAt": "2026-09-09T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-09T10:00:00.000Z",
+    "platformStatus": "open",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-19.html",
+    "rawSignals": {
+      "listingExists": true,
+      "repostCount": 2,
+      "recruitmentCountChanged": false,
+      "descriptionChanged": true,
+      "resumeViewed": false,
+      "applicationStatusChanged": true
+    },
+    "hr": {
+      "externalId": "hr-7",
+      "nameOrAlias": "招聘负责人7",
+      "lastActiveAt": "2026-09-01T08:30:00.000Z",
+      "lastReplyAt": "2026-09-03T08:00:00.000Z",
+      "replyRate": 0.54,
+      "averageReplyMinutes": 246,
+      "recentActivitySignals": [
+        "今日活跃",
+        "查看过候选人"
+      ],
+      "accountType": "recruiter",
+      "signalConfidence": 0.9
+    }
+  },
+  {
+    "platform": "mock",
+    "externalId": "boss-020",
+    "company": "远峰云",
+    "title": "Web前端开发",
+    "city": "北京",
+    "description": "远峰云正在招聘Web前端开发。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：20。",
+    "requirements": [
+      "熟悉 JavaScript",
+      "了解 HTML",
+      "具备良好的学习能力",
+      "可尽快到岗"
+    ],
+    "salary": "10-18K",
+    "publishedAt": "2026-09-10T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-10T10:00:00.000Z",
+    "platformStatus": "open",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-20.html",
+    "rawSignals": {
+      "listingExists": true,
+      "repostCount": 3,
+      "recruitmentCountChanged": false,
+      "descriptionChanged": false,
+      "resumeViewed": false,
+      "applicationStatusChanged": false
+    },
+    "hr": {
+      "externalId": "hr-8",
+      "nameOrAlias": "招聘负责人8",
+      "lastActiveAt": "2026-09-02T08:30:00.000Z",
+      "lastReplyAt": "2026-09-04T08:00:00.000Z",
+      "replyRate": 0.52,
+      "averageReplyMinutes": 258,
+      "recentActivitySignals": [
+        "本周活跃"
+      ],
+      "accountType": "manager",
+      "signalConfidence": 0.9
+    }
+  },
+  {
+    "platform": "mock",
+    "externalId": "boss-001",
+    "company": "星河科技",
+    "title": "前端开发工程师",
+    "city": "上海",
+    "description": "星河科技正在招聘前端开发工程师。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：1。",
+    "requirements": [
+      "熟悉 TypeScript",
+      "了解 React",
+      "有高质量项目经历",
+      "本科及以上学历"
+    ],
+    "salary": "15-25K",
+    "publishedAt": "2026-09-01T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-01T10:00:00.000Z",
+    "platformStatus": "open",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-1.html",
+    "rawSignals": {
+      "listingExists": true,
+      "repostCount": 0,
+      "recruitmentCountChanged": true,
+      "descriptionChanged": true,
+      "resumeViewed": true,
+      "applicationStatusChanged": true
+    },
+    "hr": {
+      "externalId": "hr-1",
+      "nameOrAlias": "招聘负责人1",
+      "lastActiveAt": "2026-09-01T08:30:00.000Z",
+      "lastReplyAt": "",
+      "replyRate": null,
+      "averageReplyMinutes": null,
+      "recentActivitySignals": [
+        "今日活跃",
+        "查看过候选人"
+      ],
+      "accountType": "recruiter",
+      "signalConfidence": 0.9
+    }
+  },
+  {
+    "platform": "mock",
+    "externalId": "boss-022",
+    "company": "云帆软件",
+    "title": "Web前端开发",
+    "city": "北京",
+    "description": "云帆软件正在招聘Web前端开发。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：2。",
+    "requirements": [
+      "熟悉 JavaScript",
+      "了解 HTML",
+      "具备良好的学习能力",
+      "可尽快到岗"
+    ],
+    "salary": "12-20K",
+    "publishedAt": "2026-09-02T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-02T10:00:00.000Z",
+    "platformStatus": "open",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-2.html",
+    "rawSignals": {
+      "listingExists": true,
+      "repostCount": 1,
+      "recruitmentCountChanged": false,
+      "descriptionChanged": false,
+      "resumeViewed": false,
+      "applicationStatusChanged": false
+    },
+    "hr": {
+      "externalId": "hr-2",
+      "nameOrAlias": "招聘负责人2",
+      "lastActiveAt": "2026-09-02T08:30:00.000Z",
+      "lastReplyAt": "2026-09-02T08:00:00.000Z",
+      "replyRate": 0.88,
+      "averageReplyMinutes": 42,
+      "recentActivitySignals": [
+        "本周活跃"
+      ],
+      "accountType": "manager",
+      "signalConfidence": 0.9
+    }
+  },
+  {
+    "platform": "mock",
+    "externalId": "boss-023",
+    "company": "北辰网络",
+    "title": "Node.js开发工程师",
+    "city": "南京",
+    "description": "北辰网络正在招聘Node.js开发工程师。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：23。",
+    "requirements": [
+      "熟悉 Node.js",
+      "了解 TypeScript",
+      "具备良好的学习能力",
+      "本科及以上学历"
+    ],
+    "salary": "10-18K",
+    "publishedAt": "2026-09-03T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-03T10:00:00.000Z",
+    "platformStatus": "open",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-23.html",
+    "rawSignals": {
+      "listingExists": true,
+      "repostCount": 2,
+      "recruitmentCountChanged": false,
+      "descriptionChanged": false,
+      "resumeViewed": false,
+      "applicationStatusChanged": false
+    },
+    "hr": {
+      "externalId": "hr-11",
+      "nameOrAlias": "招聘负责人11",
+      "lastActiveAt": "2026-09-05T08:30:00.000Z",
+      "lastReplyAt": "2026-09-07T08:00:00.000Z",
+      "replyRate": 0.46,
+      "averageReplyMinutes": 294,
+      "recentActivitySignals": [
+        "本周活跃"
+      ],
+      "accountType": "manager",
+      "signalConfidence": 0.9
+    }
+  },
+  {
+    "platform": "mock",
+    "externalId": "boss-024",
+    "company": "知行工具",
+    "title": "数据产品经理",
+    "city": "成都",
+    "description": "知行工具正在招聘数据产品经理。你将参与核心业务研发，与产品、设计和后端协作，持续改善用户体验。团队重视工程质量、清晰沟通与可验证的结果。本次招聘需求编号：24。",
+    "requirements": [
+      "熟悉 SQL",
+      "了解 沟通",
+      "具备良好的学习能力",
+      "可尽快到岗"
+    ],
+    "salary": "10-18K",
+    "publishedAt": "2026-09-04T09:00:00.000Z",
+    "lastRefreshedAt": "2026-09-04T10:00:00.000Z",
+    "platformStatus": "closed",
+    "sourceUrl": "https://www.zhipin.com/job_detail/mock-24.html",
+    "rawSignals": {
+      "listingExists": false,
+      "repostCount": 3,
+      "recruitmentCountChanged": false,
+      "descriptionChanged": false,
+      "resumeViewed": false,
+      "applicationStatusChanged": false
+    },
+    "hr": {
+      "externalId": "hr-12",
+      "nameOrAlias": "招聘负责人12",
+      "lastActiveAt": "2026-09-06T08:30:00.000Z",
+      "lastReplyAt": "2026-09-08T08:00:00.000Z",
+      "replyRate": 0.44,
+      "averageReplyMinutes": 306,
+      "recentActivitySignals": [
+        "本周活跃"
+      ],
+      "accountType": "manager",
+      "signalConfidence": 0.9
+    }
+  }
+]

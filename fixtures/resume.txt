@@ -1,0 +1,9 @@
+张同学
+手机：13800138000
+邮箱：zhang@example.com
+求职意向：前端开发工程师
+- 教育：上海理工大学 计算机科学与技术 2022-2026 本科
+- 技能：熟悉 TypeScript、React、Vue、JavaScript、CSS 和 Git
+- 项目：校园岗位推荐平台，负责 React 前端、Fastify API 与 SQLite 数据模型
+- 实习：某互联网公司前端实习生，参与企业后台页面开发与性能优化
+- 证书：CET-6

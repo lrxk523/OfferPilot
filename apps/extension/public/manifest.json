@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "OfferPilot - 应届生求职 Agent",
+  "version": "0.1.0",
+  "description": "本地优先、可追溯、需要用户确认的求职决策与执行助手。",
+  "permissions": ["sidePanel", "storage", "tabs", "activeTab", "scripting", "alarms"],
+  "host_permissions": ["https://www.zhipin.com/*", "http://127.0.0.1:4310/*", "http://localhost:4310/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "side_panel": { "default_path": "sidepanel.html" },
+  "action": { "default_title": "打开 OfferPilot" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.zhipin.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "offerpilot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,extension -c blue,magenta \"npm:dev:server\" \"npm:dev:extension\"",
+    "dev:server": "npm run dev --workspace @offerpilot/server",
+    "dev:extension": "npm run dev --workspace @offerpilot/extension",
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "start": "npm run start --workspace @offerpilot/server",
+    "demo": "npm run demo --workspace @offerpilot/server",
+    "preview": "npm run preview --workspace @offerpilot/extension"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
